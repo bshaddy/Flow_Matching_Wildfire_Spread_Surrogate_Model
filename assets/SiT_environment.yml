@@ -251,4 +251,3 @@ dependencies:
       - protobuf==6.33.0
       - pytorch-pretrained-vit==0.0.7
       - tensorboard-data-server==0.7.2
-prefix: /home1/bshaddy/miniconda3/envs/SiT
