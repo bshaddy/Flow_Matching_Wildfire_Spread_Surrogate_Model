@@ -22,7 +22,7 @@ To run sampling, activate the conda environment and then run the line: python ma
 --sampling indicates to run in the sampling mode. --config specifies the config file to use for sampling. --doc specifies the directory in exps/logs/ from which the model state should be loaded. --i is used to specify the directory in exps/image_samples/ where sampling results should be saved. --val_file is where the location of the .npy file containing the input conditions for which to generate samples is located; in datasets/\_\_init\_\_.py the location of training, testing, and validation files are also specified. If passed in the line above, the file specified by --val_file will be used in place of the validation file specified in datasets/\_\_init\_\_.py.
 
 ## Recursive sampling
-To run sampling in the recursive mode, replace --sample with --sample_recursive and provide properly formatted inputs, such as those provided at: https://doi.org/10.5281/zenodo.19599116. Outputs will be saved in the direcotry exps/image_samples_recursive/ in a folder specified by --i.
+To run sampling in the recursive mode, replace --sample with --sample_recursive in the line used fro sampling above and provide a properly formatted input .npy file, such as those provided at: https://doi.org/10.5281/zenodo.19599116. Outputs will be saved in the direcotry exps/image_samples_recursive/ in a folder specified by the string passed using --i.
 
 ## Config file 
 Model training and sampling configuration is specified in .yml files in the configs/ directory. configs/wildfire_surrogate.yml contains a starting configuration following what was used to generate the results presented in https://doi.org/10.48550/arXiv.2603.26975.
