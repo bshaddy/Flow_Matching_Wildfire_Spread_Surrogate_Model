@@ -1,0 +1,44 @@
+training:
+  batch_size: 100
+  n_epochs: 500000
+  n_iters: 400001
+  snapshot_freq: 5000
+  snapshot_sampling: true
+  prior_to_posterior: false
+
+sampling:
+  sample_size: 200
+  batch_size: 200
+  n_steps: 200
+  ckpt_id: 45000
+  final_only: true
+  control_id: 1200          # generate samples for the first control_id number of samples from the validation dataset
+
+data:
+  dataset: "wildfire_surrogate"
+  image_size: 128
+  channels: 1
+  meas_channels: 20
+  num_workers: 16
+  control_id: -1
+
+model:
+  ema: true
+  ema_rate: 0.9999
+  type: "ddpm"
+  attention_resolutions: "16"
+  num_channels: 128
+  num_res_blocks: 2
+  num_heads: 1
+  num_heads_upsample: -1
+  use_scale_shift_norm: true
+  
+
+optim:
+  weight_decay: 0.000
+  optimizer: "AdamW"
+  lr: 0.0001
+  beta1: 0.9
+  amsgrad: false
+  eps: 0.00000001
+  use_MSE_loss: true         # whether or not to use standard MSE loss over the default custom L2^2 loss 
