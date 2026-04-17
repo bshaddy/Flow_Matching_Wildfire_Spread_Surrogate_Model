@@ -14,7 +14,7 @@ A conda environment for running the codes in this repository can be created from
 ## Training model
 For training the model, first activate the conda environment. Training can then be initialized by running the line: python main.py --config wildfire_surrogate.yml --doc <log_directory> --ni
 
-The argument passed using --config specifies the config file located in configs/ to be utilized for training. configs/wildfire_surrogate.yml contains the configuration used in this work. --doc specified the directory in exps/logs/ where outputs from model training will be saved. --ni indicated no interaction and is suitable for a Slurm job launcher.
+The argument passed using --config specifies the config file located in configs/ to be utilized for training. configs/wildfire_surrogate.yml contains the configuration used in this work. --doc specified the directory in exps/logs/ where outputs from model training will be saved. --ni indicated no interaction and is suitable for a Slurm job launcher. To resume training from the last training checkpoint add --resume_training to this line. 
 
 ## Sampling
 To run sampling, activate the conda environment and then run the line: python main.py --sample --config wildfire_surrogate.yml --doc wildfire_surrogate_pretrained --ni --i <sampling_ouput_directory> --val_file datasets/wildfire_surrogate_datasets/<validation_file.npy>
