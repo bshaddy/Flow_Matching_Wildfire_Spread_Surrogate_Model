@@ -1,6 +1,8 @@
 # Flow Matching Wildfire Spread Surrogate Model
 Repository for flow matching-based wildfire spread surrogate model described in the article "Probabilistic Forecasting of Localized Wildfire Spread Based on Conditional Flow Matching" (https://doi.org/10.48550/arXiv.2603.26975).
 
+<img width="6782" height="4486" alt="training_data_figure_surrogate_model copy" src="https://github.com/user-attachments/assets/31495d0e-f981-417a-af05-d5ae9dc77482" />
+
 ## Collecting datasets and pretrained model
 The datasets and pretrained model checkpoint used to generate the results in the associated manuscript are located at: https://doi.org/10.5281/zenodo.19599116
 
