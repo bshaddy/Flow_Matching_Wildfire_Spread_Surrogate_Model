@@ -4,7 +4,7 @@ Repository for flow matching-based wildfire spread surrogate model described in 
 ## Collecting datasets and pretrained model
 The datasets and pretrained model checkpoint used to generate the results in the associated manuscript are located at: https://doi.org/10.5281/zenodo.19599116
 
-Download datasets and place them in the directory datasets/wildfire_surrogate/datasets/
+Download datasets and place them in the directory datasets/wildfire_surrogate_datasets/
 
 Download pretrained model checkpoint, checkpoint_45000.pth, and place it in the directory exps/logs/wildfire_surrogate_pretrained/
 
